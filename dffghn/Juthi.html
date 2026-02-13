@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's Day</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    color:#333;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:3.5rem;
+    color:#fff;
+    text-shadow:2px 4px 15px rgba(0,0,0,0.3);
+}
+
+.special-font{
+    font-family:'Pacifico',cursive;
+    color:#ff2e63;
+}
+
+.section{
+    max-width:900px;
+    margin:60px auto;
+    background:#ffffffcc;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.section p{
+    margin-bottom:18px;
+    line-height:1.7;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.gallery img{
+    width:280px;
+    border-radius:20px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.buttons{
+    text-align:center;
+    margin-top:20px;
+}
+
+button{
+    border:none;
+    padding:12px 22px;
+    margin:10px;
+    border-radius:30px;
+    background:#ff6f91;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff3e6c;
+    transform:scale(1.05);
+}
+
+.option-content{
+    margin-top:25px;
+    font-style:italic;
+    min-height:180px;
+}
+
+ul{
+    margin-top:15px;
+    padding-left:20px;
+}
+
+footer{
+    text-align:center;
+    padding:60px 20px;
+    color:#fff;
+    font-weight:300;
+}
+
+.end-photo{
+    margin-top:40px;
+}
+
+.end-photo img{
+    width:320px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Happy Valentines day to my love miss <span class="special-font">JUTHI</span> my <span class="special-font">SUNSHINE</span> 💖</h1>
+</header>
+
+<div class="section">
+    <p><strong>Happy Valentine’s Day to my lovely pretty girl my Sunshine❤️</strong></p>
+
+    <p>There’s a long, crazy, beautiful journey waiting for us… and honestly, I don’t want shortcuts I want every messy, silly, amazing step with you. We’ll walk slowly, laugh at the dumbest jokes, argue over who ate the last snack, make up with extra hugs, and collect a thousand little memories and probably a few embarrassing stories along the way ❤️🫠</p>
+
+    <p>Stay with me we’ll face everything together. Good days, bad days, confusing days… even the days we get lost trying to find the grocery store will feel special because it’s us. One day we’ll look back and laugh at how far we came and how many times we got lost along the way.</p>
+
+    <p>I wish you the brightest future, and selfishly… I hope I’m in all of it ❤️</p>
+
+    <p><strong>Love youuu ❤️</strong></p>
+
+    <div class="gallery">
+        <img src="photo1.jpg" alt="couple">
+    </div>
+</div>
+
+<div class="section">
+    <h2 style="text-align:center;margin-bottom:10px;">Choose 1 mood — what are you feeling now? Read it, you will feel I am with you ❤️</h2>
+
+    <div class="buttons">
+        <button onclick="showContent('romantic')">Romantic</button>
+        <button onclick="showContent('alone')">Lonely or Alone</button>
+        <button onclick="showContent('sad')">Sad</button>
+        <button onclick="showContent('nostalgic')">Nostalgic</button>
+        <button onclick="showContent('dream')">Our Dream</button>
+        <button onclick="showContent('heartbroken')">Heartbroken</button>
+    </div>
+
+    <div class="option-content" id="content"></div>
+</div>
+
+<div class="section">
+    <h2>Some songs I wanna dedicate to you 🎶</h2>
+    <ul>
+        <li>Gaa chuye bolo</li>
+        <li>Tomake chai</li>
+        <li>Tomar pichu charbo na</li>
+        <li>Mombati</li>
+        <li>Chaina meye</li>
+        <li>Ekta premer gaan likheci</li>
+        <li>Ureche mon</li>
+        <li>Tera fitoor</li>
+        <li>Dil meri na shune</li>
+        <li>Tu hi meri haqeeqat</li>
+        <li>Love me like you do</li>
+        <li>7 Years</li>
+        <li>CO2</li>
+    </ul>
+</div>
+
+<footer>
+    <p>Juthi, my sunshine 🌞❤️</p>
+
+    <p>I know sometimes life feels heavy, and your heart feels like it’s carrying more than it should. I want you to know that you are never truly alone not when I’m here, not even when the world feels cold or distant. Your feelings, your tears, your silence… all of it is safe with me. You don’t have to hide anything from me, and you don’t have to be strong for anyone, especially not me.</p>
+
+    <p>Whenever you feel sad or lonely, remember that I’m right here with you. I may not be able to take the sadness away completely, but I can hold your heart close and share the weight of it. Every heavy moment will feel lighter because we face it together. I wish I could wrap you in a hug right now and let you know with every heartbeat how deeply you matter to me.</p>
+
+    <p>You are my sunshine, Juthi, the light that brightens even my darkest days. Step by step, we’ll walk through everything, collect memories, laugh again, and make even hard days feel a little warmer. I’m not going anywhere, my dear. I’ll stay with you through every moment the good, the bad, and the quiet in between.</p>
+
+    <p><strong>Always remember, Juthi, you are loved, cherished, and never alone 🌙💛</strong></p>
+
+    <div class="end-photo">
+        <img src="photo2.png" alt="memory">
+    </div>
+</footer>
+
+<script>
+function showContent(type){
+    const content = document.getElementById('content');
+
+    const texts = {
+        romantic:`My sunshine 💛<br><br>
+You light up my world in ways you don’t even realize.
+When you smile, it feels like my whole day suddenly makes sense.
+Your voice is my favorite comfort, and your laugh is my favorite melody.
+Even on my darkest days, you’re the soft glow that keeps me warm.
+If love had a color, it would be the golden shade of you.<br><br>
+Forever grateful that my sunshine chose me. ❤️`,
+
+        alone:`Hey dear… I know you’re feeling alone right now 🤍<br><br>
+But you’re not by yourself, not really. I’m right here with you, even if I can’t sit next to you.
+You don’t have to hide your feelings from me — tell me what’s hurting or just stay quiet with me, both are okay.
+On hard days you don’t need to be strong, you can borrow my strength.
+Nothing about you is a burden to me, not your sadness, not your silence.
+We’ll get through this moment slowly, together.
+I’m not leaving your side, today or any day.<br><br>
+Take a deep breath… I’m here 🌙`,
+
+        sad:`Hey my dear sunshine… 🤍<br><br>
+I know your heart feels heavy today, and it hurts me to know you’re sad.
+You don’t have to be strong for me, my dear just be yourself.
+If you can’t explain the pain, that’s okay… let me just stay beside you.
+I wish I could hold you close and remind you how precious you are to me.
+Your tears don’t make you weak, sunshine, they just show how deeply you feel.
+We’ll breathe slowly together and let this sadness fade, step by step.<br><br>
+I’m always here for you, my dear sunshine… no matter what 🌙❤️`,
+
+        nostalgic:`prothomei mone pore sei sports day er kotha lukiye bhir er moddhe tmk khuje paowar chesta lukiye lukiye dekha cokhe cokh porle lojja paowa sir aunty ke faki deya sobar samne first hoye tmr dike takiye tola sei pic ajoo amar life best day er ektaa bolle to sesh hobe na sei din niye sei pic ta ekhane add kore dibo jodi pari ami ekhono eto pro hoy nai to sikhteci ekhono but hope eto o kharap hoitece na 🫠❤️`,
+
+        dream:`dream er kotha bolle hoyto sesh hobe na but ami amar ekhon sobcheye boro sopno tmk amar bashay paribarik anusthanik bhabe sobar mon joy kore niye asha er por eksathe amader sokol iccha puron koraa apadoto amar iccha sopno tmr sopno puron korte ekjon tmr fan hoye sob issue te support koraa <br><br>"I love to see you winning "🫠❤️`,
+
+        heartbroken:`dear amar onek kaaje onek kicute tmk onek time e onek kosto dici ik but konotai intentionally chilo na look eije ajk eita ami 12 din dhore korteci but dekho still ami time moto dite parlam na grame na gele hoyto hoye jeto but sorry ami excuse diteci na chai o na tmr sathe always jeta mone hoy boli bhul korle o thik korleo jani na amar eto pek pek kibhabe sojjo koro but amar moto ekta chup chap manushke eto update korar jonno thanks and again sorry amar jana ojana sokol bhul er jonno amake bole diyo nijeke thik kore tmr moto kore sajiye nibo "Agar tum saath ho"🫠❤️`
+    };
+
+    content.innerHTML = texts[type];
+}
+</script>
+
+</body>
+</html>
